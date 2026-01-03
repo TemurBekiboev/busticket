@@ -1,0 +1,119 @@
+body {
+  background: url('../images/ff684f72-1653-4165-8d88-4cd84e2506f7.png') no-repeat center center/cover;
+  height: 100vh;
+  color: white;
+}
+.overlay {
+  background: rgba(0,0,0,0.55);
+  position: absolute;
+  top: 0; left: 0; right:0; bottom:0;
+}
+.header {
+  position: relative;
+  z-index: 10;
+  padding: 20px 60px;
+}
+.nav-link { color: #000; font-weight: 500; }
+.box {
+  background: white;
+  color: black;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+.search-container input {
+  height: 65px;
+  font-size: 18px;
+  border-radius: 12px;
+}
+.search-btn {
+  height: 65px;
+  font-size: 20px;
+  border-radius: 12px;
+}
+.footer-box {
+  background: white;
+  color: black;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Hamburger */
+.hamburger {
+    width: 28px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    z-index: 2001; /* Above blur overlay */
+}
+
+.hamburger span {
+    height: 4px;
+    background: #333;
+    border-radius: 3px;
+    width: 100%;
+}
+
+/* MOBILE MENU FIX (VERY IMPORTANT) */
+.mobile-menu {
+    position: fixed;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background: white !important;
+    padding: 15px 20px;
+    gap: 15px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 2000 !important; /* Above overlay */
+    backdrop-filter: none !important; /* Remove blur effect */
+    filter: none !important;
+}
+
+.mobile-menu a {
+    color: #333;
+    font-size: 18px;
+    text-decoration: none;
+    z-index: 2002;
+}
+
+/* Active Menu */
+.mobile-menu.active {
+    display: flex;
+}
+
+.my_form_btn{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  border-radius: 12px;
+  padding: 10px 20px 10px 30px;
+}
+
+.my_form_btn_p{
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #7a8f99;
+  font-weight: 400;
+  font-family: bold;
+  text-align: center;
+  font-size: 1.125rem;
+}
+
+ 
+
+/* Desktop automatically hides mobile menu */
+@media (min-width: 768px) {
+    .mobile-menu {
+        display: none !important;
+    }
+}

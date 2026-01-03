@@ -1,0 +1,63 @@
+   body {
+            background: #f6f9fc;
+        }
+
+        /* Date Tabs */
+        .date-tab {
+            padding: 10px 18px;
+            border-radius: 8px;
+            background: #eef3f8;
+            cursor: pointer;
+            font-size: 14px;
+            text-align: center;
+            border: 1px solid transparent;
+            transition: 0.2s;
+        }
+
+        .date-tab.active {
+            background: #0096ff;
+            color: #fff;
+            border-color: #0096ff;
+        }
+
+        .date-tab:hover {
+            border-color: #bee3ff;
+        }
+
+        /* Table */
+        .route-table th {
+            font-weight: 600;
+            background: #f1f5f9;
+            padding: 14px;
+        }
+        .route-table td {
+            padding: 16px;
+            vertical-align: middle;
+        }
+
+        /* Mobile: Table Scroll */
+        .table-responsive {
+            border-radius: 10px;
+            overflow-x: auto;
+        }
+
+        .search-container input {
+            height: 65px;
+            font-size: 18px;
+            border-radius: 12px;
+        }
+        .search-btn {
+            height: 65px;
+            font-size: 20px;
+            border-radius: 12px;
+        }
+        
+        table tr:hover {
+            
+            cursor: pointer;
+        }
+        table tr:hover td {
+            background-color: #e3f2fd;
+        }
+
+
